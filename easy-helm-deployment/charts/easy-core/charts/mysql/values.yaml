@@ -1,0 +1,11 @@
+image:
+  repository: mysql
+  tag: latest
+  pullPolicy: IfNotPresent
+
+mysql:
+  rootPassword: rootpassword
+
+service:
+  port: 3306
+  type: ClusterIP
